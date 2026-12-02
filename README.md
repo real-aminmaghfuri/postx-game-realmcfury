@@ -38,3 +38,12 @@ Run it locally:
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/POST.json
 ```
+
+## Verification
+
+- The post is live on X from @Papi_RT13:
+  https://x.com/Papi_RT13/status/2127996389506617749 (native video,
+  1920x1080, 38.5 s, H.264 + AAC; the post's address is in `POST.json`).
+- The program's output is deterministic: running `main.ts` twice produces
+  byte-identical `/output/POST.json` (verified by running it twice and
+  comparing the outputs).
